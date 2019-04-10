@@ -18,3 +18,18 @@ These might want to be ported back into the Spryker core one.
 Should be ported back for sure.
 
 - ...
+
+
+
+## Tips
+
+Update annotations inside the plugin from project via
+```
+bin/cake annotations all -v -p StateMachine
+```
+Use `-d` to dry-run first :)
+
+Update DTOs from project via
+```
+bin/cake dto generate -v -p StateMachine
+```
