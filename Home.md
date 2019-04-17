@@ -6,7 +6,6 @@ Ported version for CakePHP and release app from
 ## Key Differences 
 Between the core (original) and this port.
 
-- Rename: StateMachineItemStateLogs model instead of StateMachineItemStateHistory
 - The Transfers have been removed in favor of the Entities for the Tables (1:1)
 
 ## Improvements
@@ -17,9 +16,13 @@ These might want to be ported back into the Spryker core one.
 ## Bugfixes
 Should be ported back for sure.
 
-- ...
+- string vs int mixup on transfers
 
+## Already ported back
+- https://github.com/spryker/spryker/pull/5232
 
+## Ideas to think about
+- Rename: StateMachineItemStateLogs model instead of StateMachineItemStateHistory
 
 ## Tips
 
