@@ -16,7 +16,7 @@ These might want to be ported back into the Spryker core one.
 ## Bugfixes
 Should be ported back for sure.
 
-- string vs int mixup on transfers
+- string vs int mixup on transfers https://github.com/spryker/spryker/pull/5243
 
 ## Already ported back
 - https://github.com/spryker/spryker/pull/5232
