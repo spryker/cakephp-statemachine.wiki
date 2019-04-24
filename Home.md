@@ -11,7 +11,8 @@ Between the core (original) and this port.
 ## Improvements
 These might want to be ported back into the Spryker core one.
 
-- More strictness (typehinting).
+- More strictness (typehinting) and PHPStan level 7.
+- Test coverage
 
 ## Bugfixes
 Should be ported back for sure.
