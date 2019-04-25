@@ -7,6 +7,7 @@ Ported version for CakePHP and release app from
 Between the core (original) and this port.
 
 - The Transfers have been removed in favor of the Entities for the Tables (1:1)
+- Command and Condition stacks are `string[]` and lazy-instantiated when needed.
 
 ## Improvements
 These might want to be ported back into the Spryker core one.
