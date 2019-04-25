@@ -6,13 +6,14 @@ Ported version for CakePHP and release app from
 ## Key Differences 
 Between the core (original) and this port.
 
-- The Transfers have been removed in favor of the Entities for the Tables (1:1)
+- The Transfers for persistence have been removed in favor of the Entities for the Tables (1:1)
+- The Transfers for pure data transfer have been replaced by [Dto](https://github.com/dereuromark/cakephp-dto) generated DTOs for more strictness.
 - Command and Condition stacks are `string[]` and lazy-instantiated when needed.
 
 ## Improvements
 These might want to be ported back into the Spryker core one.
 
-- More strictness (typehinting) and PHPStan level 7.
+- More strictness (type-hinting) and PHPStan level 7.
 - Test coverage
 
 ## Bugfixes
@@ -33,9 +34,6 @@ Update annotations inside the plugin from project via
 bin/cake annotations all -v -p StateMachine
 ```
 Use `-d` to dry-run first :)
-
-We can create custom DTOs to have a more type-safe way of transferring data (instead of entities):
-- Use [Dto](https://github.com/dereuromark/cakephp-dto) generated DTOs for more strictness.
 
 Update DTOs from project via
 ```
