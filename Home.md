@@ -19,10 +19,11 @@ These might want to be ported back into the Spryker core one.
 ## Bugfixes
 Should be ported back for sure.
 
-- string vs int mixup on transfers https://github.com/spryker/spryker/pull/5243
+- Display name ( https://github.com/spryker/cakephp-statemachine/commit/68da7c86b660e051b0247f9f4639f951e3ea02de )
 
 ## Already ported back
 - https://github.com/spryker/spryker/pull/5232
+- string vs int mixup on transfers https://github.com/spryker/spryker/pull/5243
 
 ## Ideas to think about
 - Rename: StateMachineItemStateLogs model instead of StateMachineItemStateHistory
