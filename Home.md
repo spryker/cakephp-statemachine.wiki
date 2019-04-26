@@ -15,6 +15,7 @@ These might want to be ported back into the Spryker core one.
 
 - More strictness (type-hinting) and PHPStan level 7.
 - Test coverage
+- Auto detect process for new items ( https://github.com/spryker/cakephp-statemachine/pull/8 )
 
 ## Bugfixes
 Should be ported back for sure.
