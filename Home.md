@@ -20,9 +20,10 @@ These might want to be ported back into the Spryker core one.
 ## Bugfixes
 Should be ported back for sure.
 
-- Display name ( https://github.com/spryker/cakephp-statemachine/commit/68da7c86b660e051b0247f9f4639f951e3ea02de )
+- post instead of get for trigger via URL
 
 ## Already ported back
+- Display name ( https://github.com/spryker/cakephp-statemachine/commit/68da7c86b660e051b0247f9f4639f951e3ea02de )
 - doc block fixes https://github.com/spryker/spryker/pull/5232
 - string vs int mixup on transfers https://github.com/spryker/spryker/pull/5243
 
