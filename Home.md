@@ -30,6 +30,7 @@ Should be ported back for sure.
 
 ## Ideas to think about
 - Rename: StateMachineItemStateLogs model instead of StateMachineItemStateHistory
+- Allow slugged/dashed names only, especially for states ("Ready for release" => "ready-for-release"), display name could be used (or auto humanizing for display can make the strings readable) for display.
 
 ## Tips
 
