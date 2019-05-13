@@ -21,6 +21,7 @@ These might want to be ported back into the Spryker core one.
 ## Bugfixes
 Should be ported back for sure.
 
+- log event name in error case: https://github.com/spryker/cakephp-statemachine/pull/13
 - post instead of get for trigger via URL
 
 ## Already ported back
