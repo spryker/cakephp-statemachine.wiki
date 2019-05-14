@@ -10,6 +10,7 @@ Between the core (original) and this port.
 - The Transfers for pure data transfer have been replaced by [Dto](https://github.com/dereuromark/cakephp-dto) generated DTOs for more strictness.
 - Command and Condition stacks are `string[]` and lazy-instantiated when needed.
 - onEnter events do not count as manually executable anymore (require explicit manual=true use)
+- maxEvent protection for loops also include logged transitions and persisted data now, this prevents timeout loops running forever. For state machines that want to allow this, the Configure `StateMachine.maxEventRepeats` key can be configured to a high value.
 
 ## Improvements
 These might want to be ported back into the Spryker core one.
@@ -17,6 +18,7 @@ These might want to be ported back into the Spryker core one.
 - More strictness (type-hinting) and PHPStan level 7.
 - Test coverage
 - Auto detect process for new items ( https://github.com/spryker/cakephp-statemachine/pull/8 )
+- Event name is persisted in transition logs that failed to know not only beginning state, but also what event was trying to complete.
 
 ## Bugfixes
 Should be ported back for sure.
