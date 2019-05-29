@@ -21,7 +21,7 @@ These might want to be ported back into the Spryker core one.
 - Event name is persisted in transition logs that failed to know not only beginning state, but also what event was trying to complete.
 
 ## TODO
-- [https://github.com/spryker/spryker/pull/5440](Allow sort states history for getItemWithFlag)
+- [Allow sort states history for getItemWithFlag](https://github.com/spryker/spryker/pull/5440)
 
 ## Bugfixes
 Should be ported back for sure.
