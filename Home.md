@@ -26,7 +26,6 @@ These might want to be ported back into the Spryker core one.
 ## Bugfixes
 Should be ported back for sure.
 
-- run() for Commands should be void + exception (false has no effect): https://github.com/spryker/cakephp-statemachine/pull/16
 - log event name in error case: https://github.com/spryker/cakephp-statemachine/pull/13
 - post instead of get for trigger via URL
 
